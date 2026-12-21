@@ -2,6 +2,14 @@
 
 สกิล **thai-history-diorama** สำหรับ Codex และ Claude Code ใช้ต้นแบบ **Korea V3** ที่อนุมัติเมื่อ 15 ธันวาคม 2569
 
+## ตัวอย่างผลงานจากช่อง GLOBAL TALES
+
+**สงครามเกาหลีจบจริงหรือ? ทำไมเซ็นตอนสิบโมง แต่ยังรบถึงสี่ทุ่ม**
+
+[![ดูตัวอย่างสงครามเกาหลีบน YouTube ตั้งแต่วินาทีที่ 20](https://i.ytimg.com/vi/yBUhCBjD3mM/maxresdefault.jpg)](https://www.youtube.com/watch?v=yBUhCBjD3mM&t=20s)
+
+[▶ ดูตั้งแต่วินาทีที่ 20](https://www.youtube.com/watch?v=yBUhCBjD3mM&t=20s) · [ดูตั้งแต่ต้นคลิป](https://www.youtube.com/watch?v=yBUhCBjD3mM)
+
 ## เริ่มใช้งาน
 
 เปิดโฟลเดอร์รากของคลังนี้เป็นโปรเจกต์เพื่อให้ Codex อ่าน [AGENTS.md](AGENTS.md) หรือให้ Claude Code อ่าน [CLAUDE.md](CLAUDE.md) ได้เอง อ่าน [ความจำล่าสุด](MEMORY.md) สำหรับข้อกำหนดภาพ เสียง และการส่งงาน
