@@ -1,0 +1,97 @@
+{
+  "watermark": {
+    "text": "GLOBAL TALES",
+    "color": "#ffe2ad",
+    "position": "center_below_subtitles",
+    "always_visible": true,
+    "landscape": {
+      "width": 1920,
+      "height": 1080,
+      "subtitle_baseline": 972,
+      "subtitle_size": 60,
+      "line_gap": 79,
+      "mark_baseline": 1036,
+      "mark_size": 32,
+      "max_text_width": 1728,
+      "subtitle_outline": 3.4,
+      "gradient_top": 817.2
+    },
+    "portrait": {
+      "width": 1080,
+      "height": 1920,
+      "subtitle_baseline": 1460,
+      "subtitle_size": 65,
+      "line_gap": 92,
+      "mark_baseline": 1564,
+      "mark_size": 41,
+      "max_text_width": 890,
+      "subtitle_outline": 4.2,
+      "gradient_top": 1260.1
+    }
+  },
+  "opening_cover_seconds": 0.4166666666666667,
+  "platforms": {
+    "youtube": {
+      "name": "YouTube",
+      "video": "full.mp4",
+      "cover": "wide.jpg",
+      "layout": "landscape",
+      "angle": "คำถามหลักของตอนและสิ่งที่ผู้ชมจะได้รู้"
+    },
+    "shorts": {
+      "name": "YouTube Shorts",
+      "video": "shorts.mp4",
+      "cover": "shorts.jpg",
+      "layout": "portrait",
+      "angle": "คำถามชวนสงสัยและคำตอบจากเหตุการณ์เดียว"
+    },
+    "reels": {
+      "name": "Facebook / Instagram Reels",
+      "video": "reels.mp4",
+      "cover": "reels.jpg",
+      "layout": "portrait",
+      "angle": "ความรู้สึกหรือทางเลือกของตัวละคร มีบทสรุป"
+    },
+    "tiktok": {
+      "name": "TikTok",
+      "video": "tiktok.mp4",
+      "cover": "tiktok.jpg",
+      "layout": "portrait",
+      "angle": "ข้อเท็จจริงน่าสนใจที่เชื่อมกับคนดูไทยได้อย่างมีหลักฐาน"
+    }
+  },
+  "copy_fields": [
+    "title",
+    "alternate_title",
+    "caption",
+    "hashtags",
+    "tags",
+    "keywords",
+    "pinned_comment"
+  ],
+  "artifacts": [
+    "posts-th.txt",
+    "posts.html",
+    "covers-posts.zip",
+    "global-tales.zip"
+  ],
+  "typography": {
+    "cover": {
+      "family": "Mali",
+      "weight": 300,
+      "alias": "MaliLight",
+      "file": "fonts/Mali-Light.ttf"
+    },
+    "subtitles": {
+      "family": "Mali",
+      "weight": 400,
+      "alias": "MaliRegular",
+      "file": "fonts/Mali-Regular.ttf"
+    },
+    "watermark": {
+      "alias": "KanitExtraBold",
+      "file": "Kanit-ExtraBold.ttf"
+    },
+    "synthetic_bold_thai": false
+  }
+}

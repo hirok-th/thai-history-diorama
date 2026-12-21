@@ -1,0 +1,4 @@
+interface:
+  display_name: "จิ๋วเล่าโลก • GLOBAL TALES | Korea V3"
+  short_description: "ฉาก 3D ตัวละคร 2D แขนขาก้างดำ ธงตรงยุค ภาพลื่น 48 fps"
+  default_prompt: "$thai-history-diorama สร้างคลิปเรื่อง [ชื่อเรื่อง] ตามมาตรฐาน Korea V3 พร้อมชุด GLOBAL TALES"

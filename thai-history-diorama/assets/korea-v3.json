@@ -1,0 +1,160 @@
+{
+  "skill": "thai-history-diorama",
+  "version": "Korea V3",
+  "approved": "2026-12-15",
+  "exclusive": true,
+  "default_seconds": 1500,
+  "short_preview_seconds": 300,
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 48,
+    "codec": "h264"
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2
+  },
+  "subtitles": {
+    "language": "th",
+    "sidecar": "srt",
+    "narrator": "#fffefb",
+    "character": "#ffdf67",
+    "family": "Mali",
+    "weight": 400,
+    "synthetic_bold": false
+  },
+  "voice": {
+    "provider": "ElevenLabs",
+    "model": "eleven_v3",
+    "language": "th",
+    "narrator": {
+      "name": "Ohm",
+      "voice_id": "tKtPl8obOBs5uPMei6yN"
+    },
+    "characters": {
+      "name": "Ake",
+      "voice_id": "JTfQv1rq84UdcXVunY5m"
+    },
+    "similarity_boost": 0.79,
+    "defaults": {
+      "stability": 0.5,
+      "speed": {
+        "narrator": 1,
+        "characters": 1
+      }
+    }
+  },
+  "reference": {
+    "clip": "korea/v3/publish/korea-v3-5min.mp4",
+    "sha256": "1dc0dec2970fdff64166ffc75a315e97dd6244594d90f783df3ed5440836758a",
+    "seconds": 300,
+    "embedded": "assets/korea-v3/sample.mp4",
+    "embedded_sha256": "37bc227cf5b57fc0394b84a7e8d6dda50152ed5330d2a877b5dac9598fd61e54",
+    "staging": "references/korea-v3.md",
+    "status": "sole_approved_style"
+  },
+  "chapter_guide": [
+    {
+      "seconds": 110,
+      "focus": "เปิดด้วยผลที่คนเห็นและเสียงในเหตุการณ์ ถามคำถามหลักราววินาทีที่ 20"
+    },
+    {
+      "seconds": 190,
+      "focus": "พาย้อนดูต้นเหตุและผู้เกี่ยวข้อง"
+    },
+    {
+      "seconds": 235,
+      "focus": "การตัดสินใจแรกและผลต่อผู้คน"
+    },
+    {
+      "seconds": 230,
+      "focus": "วางเงื่อนไขและแสดงจุดเปลี่ยน"
+    },
+    {
+      "seconds": 210,
+      "focus": "ติดตามผลที่คาดไม่ถึง"
+    },
+    {
+      "seconds": 195,
+      "focus": "ย้อนหาคนและสิ่งของต้นเรื่อง"
+    },
+    {
+      "seconds": 330,
+      "focus": "เผยหลักฐาน สรุปผลที่ยังอยู่และตอบคำถามแรก"
+    }
+  ],
+  "response_footer": {
+    "required": true,
+    "title": "วิธีเรียกใช้สกิล",
+    "codex": "$thai-history-diorama สร้างคลิปเรื่อง [ชื่อเรื่อง]",
+    "claude_code": "/thai-history-diorama สร้างคลิปเรื่อง [ชื่อเรื่อง]",
+    "override": "ความยาว 10 นาที"
+  },
+  "style": {
+    "id": "korea-v3",
+    "guide": "references/korea-v3.md",
+    "clip": "korea/v3/publish/korea-v3-5min.mp4",
+    "preview": "assets/korea-v3/sample.mp4",
+    "staging": {
+      "shotlist_option": "--field",
+      "environment": "3D",
+      "characters": "2D",
+      "limbs": "black rounded thin curves",
+      "foot_plant": true,
+      "arm_leg_counter_swing": true,
+      "cloth_texture": true,
+      "follow_narrated_event": true,
+      "still_substitutes": false,
+      "animated_maps": "only when geography matters",
+      "flags": "verified period, party, emblem and ratio, animated cloth",
+      "vehicles": "period-specific, grounded with rotating wheels",
+      "battlefield": {
+        "opposing_groups_in_action": true,
+        "period_costumes": true,
+        "period_weapon_props": true
+      },
+      "sync_effects_to_picture": true,
+      "depth_occlusion": true,
+      "lighting": [
+        "key",
+        "skylight",
+        "contact shadows",
+        "cast shadows",
+        "depth haze"
+      ],
+      "collision_check": "actors, camera and vehicles vs scenery every frame plus visual checks at contact"
+    },
+    "tempo": {
+      "narrator": 1.3,
+      "characters": 1.0,
+      "music": 1.0,
+      "effects": 1.0,
+      "video": 1.0,
+      "stage": "isolated_dialogue_before_mix",
+      "preserve_pitch": true,
+      "apply_once": true,
+      "keep_requested_duration": true,
+      "tool": "scripts/field_tempo.py"
+    },
+    "sound": {
+      "script": "scripts/story_audio.py",
+      "required": true,
+      "layers": [
+        "ambience",
+        "physical_actions",
+        "story_accents",
+        "music"
+      ],
+      "duck_under_voice": true,
+      "allow_intentional_silence": true,
+      "step_contact": 0.808,
+      "window_ms": 50,
+      "duck_floor": 0.62,
+      "duck_ceiling": 1.13,
+      "intercept": 1.18,
+      "slope": 2.1
+    }
+  }
+}
